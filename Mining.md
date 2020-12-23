@@ -8,4 +8,5 @@
 | Wasteless Haste | Keine | 5 | Wenn ein Erz abgebaut wird erhält man für kurze Zeit einen Haste Buff / Level 1: 2s Haste I , Level 2: 5s Haste I, Level 3: 10s Haste I, Level 4: 5s Haste II danach 5s Haste I, Level 5: 10s Haste II |
 | More Bombs | Keine | 5 | +1 TNT pro Level wenn TNT gecraftet wird |
 
+
  

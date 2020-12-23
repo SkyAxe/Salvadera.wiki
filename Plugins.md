@@ -1,5 +1,5 @@
 # Übersicht über die Einzelnen Plugins
-### FRPG
+### [FRPG](FRPG)
 - ein RPG Plugin welches uns ein komplettes Skill und Exp System zur Verfügung stellt
 ### Harbor
 - ein überarbeitetes Schlafsystem

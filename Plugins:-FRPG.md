@@ -7,7 +7,7 @@ Aller 10 Level bekommt ihr einen Passiven Token mit welchem ihr einen Passiven S
 
 ## Professionen
 ###[Global] (nicht aktiviert)
-### [Mining](Mining: Plugins)
+### [Mining: Plugins](Mining)
 - betrifft das abbauen von Erzen, Steinen, Obisidian etc. 
 ### [Digging](Digging: Plugins)
 - betrifft das abbauen von Blöcken wie Erde oder Sand mit einer Schaufel 

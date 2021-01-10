@@ -7,14 +7,14 @@ Aller 10 Level bekommt ihr einen Passiven Token mit welchem ihr einen Passiven S
 
 ## Professionen
 ### Global (nicht aktiviert)
-### [Digging](Digging: Plugins)
+### [Digging](https://github.com/SkyAxe/Salvadera/wiki/Digging%3A-Plugins)
 - betrifft das abbauen von Blöcken wie Erde oder Sand mit einer Schaufel
-### [Woodcutting](Woodcutting: Plugins)
+### [Woodcutting](https://github.com/SkyAxe/Salvadera/wiki/Woodcutting%3A-Plugins)
 - betrifft das Fällen von Bäumen und das abbauen von Planken
 ### [Mining](https://github.com/SkyAxe/Salvadera/wiki/Mining%3A-Plugins)
 - betrifft das abbauen von Erzen, Steinen, Obisidian etc. 
-### [Farming] (Farming:Plugins)
-### Fishing (nicht aktiviert) 
+### [Farming](https://github.com/SkyAxe/Salvadera/wiki/Farming%3A-Plugins)
+### [Fishing](https://github.com/SkyAxe/Salvadera/wiki/Fishing%3A-Plugins) 
 ### Archery (nicht aktiviert) 
 ### Beast Mastery (nicht aktiviert) 
 ### Swordsmanship (nicht aktiviert)

@@ -7,3 +7,6 @@
 - einzelne Veränderungen zu Ancient Debris und Netherite
 ### ChestPlusPlus
 - ein besseres Filtersystem und Remote Kisten
+### PortableHorses
+- ermöglicht es Pferde in einen Sattel zu packen und somit jederzeit deployen zu können
+### 

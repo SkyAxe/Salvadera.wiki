@@ -13,7 +13,7 @@ Aller 10 Level bekommt ihr einen Passiven Token mit welchem ihr einen Passiven S
 - betrifft das Fällen von Bäumen und das abbauen von Planken
 ### [Mining] (Mining: Plugins)
 - betrifft das abbauen von Erzen, Steinen, Obisidian etc. 
-### Farming (nicht aktiviert) 
+### [Farming] (Farming:Plugins)
 ### Fishing (nicht aktiviert) 
 ### Archery (nicht aktiviert) 
 ### Beast Mastery (nicht aktiviert) 

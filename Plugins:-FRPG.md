@@ -11,7 +11,7 @@ Aller 10 Level bekommt ihr einen Passiven Token mit welchem ihr einen Passiven S
 - betrifft das abbauen von Blöcken wie Erde oder Sand mit einer Schaufel
 ### [Woodcutting](Woodcutting: Plugins)
 - betrifft das Fällen von Bäumen und das abbauen von Planken
-### [Mining] ((https://github.com/SkyAxe/Salvadera/wiki/Mining%3A-Plugins))
+### [Mining] (https://github.com/SkyAxe/Salvadera/wiki/Mining%3A-Plugins)
 - betrifft das abbauen von Erzen, Steinen, Obisidian etc. 
 ### [Farming] (Farming:Plugins)
 ### Fishing (nicht aktiviert) 
